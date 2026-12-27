@@ -9,7 +9,7 @@ I work in HR and payroll in Toronto and I am learning data analytics from scratc
 ## Roadmap
 
 - [x] GitHub basics: repositories, branches, commits and pull requests
-- [ ] Excel foundations: cleaning data, lookups and PivotTables
+- [x] Excel foundations: cleaning data, lookups and PivotTables
 - [ ] SQL: querying, joins and window functions
 - [ ] Tableau: first public dashboard
 - [ ] Power BI and the PL-300 exam
