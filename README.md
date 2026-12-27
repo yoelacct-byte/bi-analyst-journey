@@ -20,6 +20,7 @@ I work in HR and payroll in Toronto and I am learning data analytics from scratc
 
 - **December 9, 2026:** Created my GitHub account and first repository.
 - **December 10, 2026:** Completed the Introduction to GitHub exercise and created this repository.
+- **December 27, 2026:** Finished Excel foundations. Uploaded the Week 2 payroll workbook and the 5 things note.
 
 ## Projects
 
